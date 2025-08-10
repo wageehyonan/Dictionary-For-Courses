@@ -1,0 +1,14 @@
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.AssemblyInfoInputs.cache
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.AssemblyInfo.cs
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.csproj.CoreCompileInputs.cache
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\bin\Debug\net8.0\Course Dictionary.exe
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\bin\Debug\net8.0\Course Dictionary.deps.json
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\bin\Debug\net8.0\Course Dictionary.runtimeconfig.json
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\bin\Debug\net8.0\Course Dictionary.dll
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\bin\Debug\net8.0\Course Dictionary.pdb
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.dll
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\refint\Course Dictionary.dll
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.pdb
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\Course Dictionary.genruntimeconfig.cache
+E:\ASP.NET Course\Advanced C#\session 3\Course Dictionary\Course Dictionary\obj\Debug\net8.0\ref\Course Dictionary.dll
